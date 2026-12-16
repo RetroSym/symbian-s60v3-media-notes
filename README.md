@@ -4,7 +4,7 @@
 3rd Edition FP2 (Nokia N79)**: what the phone's multimedia stack really does, what failed
 (with the error codes), which capabilities you need (spoiler: **a hacked phone**), and the
 small native programs that were used to find out. It comes out of building voice and video
-calls for [RetroTele](https://github.com/manojanasuri16/RetroTele), a Telegram client for the N79.
+calls for [RetroTele](https://github.com/RetroSym/RetroTele), a Telegram client for the N79.
 
 Read [docs/FINDINGS.md](docs/FINDINGS.md) first; the code is the evidence.
 
@@ -45,7 +45,7 @@ same UID/SID make the phone refuse the whole installation with only "Unable to i
 
 ## Build
 
-Needs the toolchain from [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain)
+Needs the toolchain from [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain)
 (GnuPoc + CSL GCCE 3.4.3 + S60 3.2 FP2 SDK + PyS60 1.4.5 SDK; the Nokia SDK and the API Plug-In Pack
 (which contains the VoIP Audio Services headers/libs, `voipaudiointfc.lib`) must be obtained by you).
 
@@ -54,7 +54,7 @@ SYMBIAN_SDK=/path/to/symbian-sdk sh build.sh      # -> out/*.exe, out/tgvdisp.py
 ```
 
 Packaging into a `.sis` is not part of this repo (the RetroTele build scripts use ensymble and a
-self-signed certificate; see the [pys60-toolbox](https://github.com/manojanasuri16/pys60-toolbox)
+self-signed certificate; see the [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox)
 notes). Nokia's VoIP Audio Services SISX (needed on the phone for `voiptest`) is Nokia's and is
 **not** redistributable; take it from the API Plug-In Pack you downloaded.
 
@@ -86,4 +86,4 @@ are trademarks or property of their owners; this repo contains no Nokia SDK code
 
 ## Part of the RetroArchive ecosystem
 
-Extracted from [RetroTele](https://github.com/manojanasuri16/RetroTele). All apps, guides and open-source repos are listed on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/) (see the [Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain).
+Extracted from [RetroTele](https://github.com/RetroSym/RetroTele). All apps, guides and open-source repos are listed on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/) (see the [Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain).

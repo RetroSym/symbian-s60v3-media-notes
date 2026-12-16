@@ -76,6 +76,10 @@ plugins need them. A process may only load DLLs that have at least its own capab
 interpreter lacks `MultimediaDD`** (that is why the helpers are separate EXEs and talk to Python over
 localhost UDP and a shared chunk instead of being `.pyd` modules).
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## Licence
 
 MIT (see [LICENSE](LICENSE)). `native/vidbench/clip_data.h` and `native/tgvideo/clip_data.h` are

@@ -12,7 +12,7 @@ Read [docs/FINDINGS.md](docs/FINDINGS.md) first; the code is the evidence.
 > hardware.** All helper programs here are built with `MultimediaDD`, `ReadDeviceData` and
 > `WriteDeviceData`, which a self-signed package cannot be granted on a stock S60 3rd Edition
 > phone. On the N79 that means EasyHackKit / **RomPatcher+** with **Install Server RP+** and
-> **Open4All RP+** (see the [unlock guide](https://github.com/manojanasuri16/symbian-unlock-guide)).
+> **Open4All RP+** (see the [unlock guide](https://github.com/RetroSym/symbian-unlock-guide)).
 > Verified from the built binaries, see "Capabilities" below.
 
 ## Status
